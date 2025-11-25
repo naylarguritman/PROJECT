@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corn Analytics - Prediksi Hasil Panen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Slideshow -->
+    <div class="background-slideshow">
+        <div class="bg-slide active" style="background-image: url('corn1.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('corn2.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('corn3.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('corn4.jpg');"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="corn-icon">🌽</span>
+                <span class="brand-text">Corn Analytics</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#analytics">Analitik</a></li>
+                <li><a href="#model">Model</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#interactive">Interaktif</a></li>
+                <li><a href="#contact" class="btn-contact">Hubungi Kami</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Analisis Prediksi Hasil Panen Jagung</h1>
+                <p class="hero-subtitle">Membandingkan Akurasi Model ARIMA berbasis DAX dengan Regresi Linear Tradisional</p>
+                <div class="hero-buttons">
+                    <a href="#analytics" class="btn-primary">Lihat Analisis</a>
+                    <a href="#interactive" class="btn-secondary">Dashboard Interaktif</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Comparison Section -->
+    <section id="analytics" class="model-comparison">
+        <div class="container">
+            <h2 class="section-title">Perbandingan Model Prediksi</h2>
+            <p class="section-subtitle">Evaluasi komprehensif terhadap dua pendekatan forecasting hasil panen</p>
+            
+            <div class="comparison-grid">
+                <div class="model-card arima">
+                    <div class="model-icon">📊</div>
+                    <h3>ARIMA (DAX)</h3>
+                    <p class="model-desc">AutoRegressive Integrated Moving Average dengan implementasi DAX di Power BI</p>
+                    <div class="metrics">
+                        <div class="metric">
+                            <span class="metric-label">R² Score</span>
+                            <span class="metric-value">0.85-0.92</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">MAPE</span>
+                            <span class="metric-value">5-8%</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Kecepatan</span>
+                            <span class="metric-value">Real-time</span>
+                        </div>
+                    </div>
+                    <div class="advantages">
+                        <h4>Keunggulan:</h4>
+                        <ul>
+                            <li>Menangkap pola musiman dengan baik</li>
+                            <li>Adaptif terhadap tren jangka pendek</li>
+                            <li>Integrasi seamless dengan Power BI</li>
+                            <li>Update otomatis saat data berubah</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="model-card regression">
+                    <div class="model-icon">📈</div>
+                    <h3>Regresi Linear</h3>
+                    <p class="model-desc">Pendekatan statistik klasik untuk prediksi time series</p>
+                    <div class="metrics">
+                        <div class="metric">
+                            <span class="metric-label">R² Score</span>
+                            <span class="metric-value">0.75-0.82</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">MAPE</span>
+                            <span class="metric-value">8-12%</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Kecepatan</span>
+                            <span class="metric-value">Cepat</span>
+                        </div>
+                    </div>
+                    <div class="advantages">
+                        <h4>Keunggulan:</h4>
+                        <ul>
+                            <li>Interpretasi hasil yang mudah</li>
+                            <li>Komputasi ringan dan cepat</li>
+                            <li>Stabil untuk tren linear</li>
+                            <li>Basis matematis yang kuat</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Findings -->
+            <div class="key-findings">
+                <h3>🎯 Temuan Utama</h3>
+                <div class="findings-grid">
+                    <div class="finding-card">
+                        <h4>Akurasi Superior</h4>
+                        <p>ARIMA berbasis DAX menunjukkan peningkatan akurasi 10-15% dibanding regresi linear, terutama pada data dengan pola musiman kuat</p>
+                    </div>
+                    <div class="finding-card">
+                        <h4>Fleksibilitas Model</h4>
+                        <p>ARIMA lebih adaptif terhadap perubahan pola, sementara regresi lebih cocok untuk tren yang stabil dan linear</p>
+                    </div>
+                    <div class="finding-card">
+                        <h4>Implementasi Praktis</h4>
+                        <p>Integrasi DAX memungkinkan update prediksi secara real-time tanpa perlu re-training model eksternal</p>
+                    </div>
+                    <div class="finding-card">
+                        <h4>Residual Analysis</h4>
+                        <p>Distribusi residual ARIMA lebih terpusat di sekitar nol, mengindikasikan fitting yang lebih baik</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Insights Section -->
+    <section id="model" class="data-insights">
+        <div class="container">
+            <h2 class="section-title">Insights dari Data</h2>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-number">5.75</div>
+                    <div class="insight-label">Rata-rata Hasil Panen (Ton/Ha)</div>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-number">5K+</div>
+                    <div class="insight-label">Total Lahan Teranalisis</div>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-number">-2.8%</div>
+                    <div class="insight-label">Tren Penurunan (2021-2025)</div>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-number">4-7</div>
+                    <div class="insight-label">Range Hasil Optimal (Ton/Ha)</div>
+                </div>
+            </div>
+
+            <!-- Analysis Points -->
+            <div class="analysis-points">
+                <div class="point">
+                    <span class="point-icon">🌾</span>
+                    <div class="point-content">
+                        <h4>Kualitas Tanah Berpengaruh Signifikan</h4>
+                        <p>Analisis menunjukkan konsistensi hasil panen di berbagai kategori kualitas tanah (Baik, Kurang, Buruk, Sedang) dengan rata-rata ~5.75 ton/ha</p>
+                    </div>
+                </div>
+                <div class="point">
+                    <span class="point-icon">📅</span>
+                    <div class="point-content">
+                        <h4>Pola Musiman Terdeteksi</h4>
+                        <p>Model ARIMA berhasil menangkap fluktuasi musiman yang tidak terdeteksi oleh regresi linear sederhana</p>
+                    </div>
+                </div>
+                <div class="point">
+                    <span class="point-icon">📉</span>
+                    <div class="point-content">
+                        <h4>Tren Menurun Memerlukan Perhatian</h4>
+                        <p>Data historis menunjukkan penurunan hasil panen dari ~5.85 (2022) ke ~5.65 ton/ha (2025), menandakan perlunya intervensi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Power BI Dashboard Section -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <h2 class="section-title">Dashboard Power BI</h2>
+            <p class="section-subtitle">Eksplorasi data dan prediksi hasil panen secara real-time</p>
+            
+            <div class="dashboard-container">
+                <div class="dashboard-loader">
+                    <div class="loader-spinner"></div>
+                    <p>Memuat Dashboard Power BI...</p>
+                </div>
+                <iframe 
+                    title="Corn Analytics Dashboard" 
+                    width="100%" 
+                    height="600" 
+                    src="https://app.powerbi.com/reportEmbed?reportId=6e1626ac-c626-4b24-a63e-f92d65d83588&autoAuth=true&ctid=fedd5298-8e66-45f1-b321-fd38ad0ff722" 
+                    frameborder="0" 
+                    allowFullScreen="true">
+                </iframe>
+            </div>
+
+            <div class="dashboard-features">
+                <h3>Fitur Dashboard</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-icon">📊</span>
+                        <h4>Visualisasi Interaktif</h4>
+                        <p>Grafik dinamis untuk analisis tren hasil panen</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔍</span>
+                        <h4>Filter & Drill-down</h4>
+                        <p>Eksplorasi data berdasarkan varietas dan kualitas tanah</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📈</span>
+                        <h4>Prediksi Real-time</h4>
+                        <p>Model ARIMA terintegrasi untuk forecasting</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📋</span>
+                        <h4>Perbandingan Model</h4>
+                        <p>Analisis komparatif ARIMA vs Regresi Linear</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Dashboard Section -->
+    <section id="interactive" class="interactive-section">
+        <div class="container">
+            <h2 class="section-title">Dashboard Interaktif</h2>
+            <p class="section-subtitle">Simulasi prediksi hasil panen dengan parameter kustom</p>
+
+            <!-- Control Panel -->
+            <div class="control-panel">
+                <div class="control-panel-header">
+                    <h3>⚙️ Parameter Prediksi</h3>
+                    <p>Sesuaikan parameter untuk melihat prediksi hasil panen yang akurat</p>
+                </div>
+
+                <div class="control-grid">
+                    <div class="control-group">
+                        <label for="soilQuality">
+                            <span class="label-icon">🌱</span>
+                            <span class="label-text">Kualitas Tanah</span>
+                        </label>
+                        <div class="select-wrapper">
+                            <select id="soilQuality">
+                                <option value="baik">⭐ Baik - Subur & Nutrisi Tinggi</option>
+                                <option value="sedang" selected>✓ Sedang - Kondisi Normal</option>
+                                <option value="kurang">⚠️ Kurang - Perlu Pemupukan</option>
+                                <option value="buruk">❌ Buruk - Kualitas Rendah</option>
+                            </select>
+                            <span class="select-arrow">▼</span>
+                        </div>
+                        <small class="helper-text">Pilih kondisi tanah pada lahan Anda</small>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="variety">
+                            <span class="label-icon">🌽</span>
+                            <span class="label-text">Varietas Jagung</span>
+                        </label>
+                        <div class="select-wrapper">
+                            <select id="variety">
+                                <option value="lokal">🏡 Varietas Lokal - Adaptif Lokal</option>
+                                <option value="hibrida" selected>🔬 Varietas Hibrida - Hasil Tinggi</option>
+                            </select>
+                            <span class="select-arrow">▼</span>
+                        </div>
+                        <small class="helper-text">Jenis bibit yang akan ditanam</small>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="harvestMonth">
+                            <span class="label-icon">📅</span>
+                            <span class="label-text">Bulan Panen</span>
+                        </label>
+                        <div class="select-wrapper">
+                            <select id="harvestMonth">
+                                <option value="1">❄️ Januari - Musim Hujan</option>
+                                <option value="2">❄️ Februari - Musim Hujan</option>
+                                <option value="3">🌤️ Maret - Peralihan</option>
+                                <option value="4">☀️ April - Mulai Kering</option>
+                                <option value="5" selected>☀️ Mei - Musim Kemarau</option>
+                                <option value="6">☀️ Juni - Musim Kemarau</option>
+                                <option value="7">☀️ Juli - Puncak Kemarau</option>
+                                <option value="8">☀️ Agustus - Puncak Kemarau</option>
+                                <option value="9">🌤️ September - Peralihan</option>
+                                <option value="10">🌧️ Oktober - Mulai Hujan</option>
+                                <option value="11">🌧️ November - Musim Hujan</option>
+                                <option value="12">❄️ Desember - Musim Hujan</option>
+                            </select>
+                            <span class="select-arrow">▼</span>
+                        </div>
+                        <small class="helper-text">Target waktu panen yang diharapkan</small>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="landArea">
+                            <span class="label-icon">📏</span>
+                            <span class="label-text">Luas Lahan (Ha)</span>
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="number" id="landArea" value="1.0" min="0.1" max="100" step="0.1">
+                            <span class="input-unit">Ha</span>
+                        </div>
+                        <small class="helper-text">Estimasi luas area penanaman</small>
+                    </div>
+                </div>
+
+                <div class="control-actions">
+                    <button id="predictBtn" class="btn-predict">
+                        <span class="btn-icon">🎯</span>
+                        <span class="btn-text">Hitung Prediksi</span>
+                    </button>
+                    <button id="resetBtn" class="btn-reset">
+                        <span class="btn-icon">🔄</span>
+                        <span class="btn-text">Reset</span>
+                    </button>
+                </div>
+
+                <div class="info-banner">
+                    <span class="info-icon">💡</span>
+                    <p>Model ARIMA akan memberikan prediksi yang lebih akurat dengan mempertimbangkan pola musiman dan tren historis</p>
+                </div>
+            </div>
+
+            <!-- Results Display -->
+            <div class="prediction-results">
+                <div class="result-card arima-result">
+                    <h3>📊 Prediksi ARIMA</h3>
+                    <div class="result-value">
+                        <span class="value" id="arimaValue">5.75</span>
+                        <span class="unit">ton/ha</span>
+                    </div>
+                    <div class="confidence">
+                        <span>Confidence: </span>
+                        <span class="confidence-bar">
+                            <span class="confidence-fill arima-fill"></span>
+                        </span>
+                        <span id="arimaConfidence">92%</span>
+                    </div>
+                </div>
+
+                <div class="result-card regression-result">
+                    <h3>📈 Prediksi Regresi</h3>
+                    <div class="result-value">
+                        <span class="value" id="regressionValue">5.45</span>
+                        <span class="unit">ton/ha</span>
+                    </div>
+                    <div class="confidence">
+                        <span>Confidence: </span>
+                        <span class="confidence-bar">
+                            <span class="confidence-fill regression-fill"></span>
+                        </span>
+                        <span id="regressionConfidence">78%</span>
+                    </div>
+                </div>
+
+                <div class="result-card comparison-result">
+                    <h3>🎯 Perbandingan</h3>
+                    <div class="comparison-info">
+                        <p><strong>Selisih:</strong> <span id="difference">0.30</span> ton/ha</p>
+                        <p><strong>Model Terbaik:</strong> <span id="bestModel">ARIMA</span></p>
+                        <p><strong>Akurasi Relatif:</strong> <span id="accuracy">+15%</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chart Visualization -->
+            <div class="chart-container">
+                <canvas id="predictionChart"></canvas>
+            </div>
+
+            <!-- Historical Comparison -->
+            <div class="historical-section">
+                <h3>📊 Performa Historis Model</h3>
+                <div class="historical-grid">
+                    <div class="historical-card">
+                        <h4>Rata-rata Error (MAPE)</h4>
+                        <canvas id="mapeChart"></canvas>
+                    </div>
+                    <div class="historical-card">
+                        <h4>R² Score Comparison</h4>
+                        <canvas id="r2Chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion Section -->
+    <section class="conclusion">
+        <div class="container">
+            <h2 class="section-title">Kesimpulan</h2>
+            <div class="conclusion-content">
+                <p class="conclusion-text">
+                    Berdasarkan analisis komprehensif terhadap 5,000+ lahan selama periode 2021-2025, 
+                    <strong>ARIMA berbasis DAX terbukti lebih akurat</strong> dalam memprediksi hasil panen jagung 
+                    dibandingkan regresi linear tradisional. Dengan R² score 0.85-0.92 vs 0.75-0.82 dan MAPE 5-8% vs 8-12%, 
+                    ARIMA memberikan prediksi yang lebih reliable, terutama untuk data dengan pola musiman yang kompleks.
+                </p>
+                <p class="conclusion-text">
+                    Namun, regresi linear tetap memiliki nilai untuk analisis eksploratif awal dan situasi dengan 
+                    tren yang sangat linear. Rekomendasi: gunakan ARIMA untuk production forecasting dan 
+                    decision-making, sementara regresi linear untuk quick insights dan baseline comparison.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌽 Corn Analytics</h3>
+                    <p>Platform analitik prediksi hasil panen berbasis AI dan data science</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p>Email: info@cornanalytics.com</p>
+                    <p>Tel: +62 xxx xxxx xxxx</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Link Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#analytics">Analitik</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#interactive">Interaktif</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Corn Analytics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
